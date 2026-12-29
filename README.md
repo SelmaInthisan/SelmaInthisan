@@ -14,7 +14,7 @@ HR Excel Dashboard — pivot tables and charts for HR analysis
 Power Query Sales Dashboard — data cleaning and dashboard with slicers
 Employee Attrition EDA — why employees leave, with business insights
 SQL Sales Analysis — joins, GROUP BY, CTEs and window functions
-House Price Regression — Multiple Linear Regression, R2 = 0.653
+Breast Cancer Classification — Logistic Regression and Decision Tree tuning, 95.6% accuracy
 Currently
 Data Science Intern at Techmindz — working on Data Analyst and Data Science tasks.
 Open to Data Analyst / Data Science fresher opportunities.
